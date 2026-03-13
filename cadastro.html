@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Cadastro de Jogador</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+background:#020617;
+}
+
+.logo{
+color:#22c55e;
+font-weight:bold;
+font-size:22px;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+}
+
+.container{
+padding:60px 20px;
+}
+
+input,select{
+width:300px;
+padding:12px;
+margin:10px;
+border-radius:8px;
+border:none;
+}
+
+button{
+padding:12px 30px;
+background:#22c55e;
+border:none;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.linkforms{
+margin-top:30px;
+display:block;
+color:#22c55e;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">⚽ TIME JOVEM</div>
+
+<div class="menu">
+<a href="index.html">Início</a>
+<a href="sobre.html">Sobre</a>
+<a href="cadastro.html">Cadastro</a>
+</div>
+</nav>
+
+<div class="container">
+
+<h1>Cadastro de Jogador</h1>
+
+<form>
+
+<input type="text" placeholder="Seu nome" required><br>
+
+<input type="number" placeholder="Sua idade" required><br>
+
+<select required>
+<option>Posição</option>
+<option>Goleiro</option>
+<option>Zagueiro</option>
+<option>Meio campo</option>
+<option>Atacante</option>
+</select><br>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+<a class="linkforms" target="_blank"
+href="https://docs.google.com/forms/d/1M2yEfqk3kwtb3Rn7-JpP1v53_cBhSh3RGfvbM9Dg6IU/viewform">
+Ou preencher pelo Google Forms
+</a>
+
+</div>
+
+</body>
+</html>
